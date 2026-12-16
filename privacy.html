@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<title>DGG Mobile Privacy Policy</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:0 22px;max-width:800px;color:#d9e2ef;background:#0c1018;font:17px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+header,footer,nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+header,footer{justify-content:space-between;padding:24px 0;border-bottom:1px solid #2c384b}
+strong{font-size:22px;letter-spacing:-.04em}
+span,a,h2{color:#80d2ff}
+a{padding:6px 0;text-underline-offset:4px}
+a:hover,a:focus-visible,a[aria-current]{color:white}
+nav{font-size:15px}
+h1,strong{color:white}
+h1{font-size:clamp(2rem,7vw,3.2rem);margin:36px 0 8px;letter-spacing:-.045em;line-height:1.15}
+h2{margin:0;font-size:1.3em;line-height:1.3}
+small,footer{color:#afbed1}
+section{margin-top:30px}
+section a{display:block;width:fit-content}
+section .action{background:#80d2ff;color:#092237;border-radius:12px;padding:10px 18px;font-weight:650;text-decoration:none;margin:16px 0 6px}
+section .action:hover,section .action:focus-visible{background:#b8e7ff;color:#092237}
+p{margin:12px 0}
+footer{margin-top:42px;border-top:1px solid #2c384b;border-bottom:none;font-size:15px}
+@media print{body,small,h1,strong,span,a,h2,footer{color:black!important;background:white}nav{display:none}h2{break-after:avoid}section a:after{content:" (" attr(href) ")"}}
+</style>
+</head>
+<body>
+<header><strong>DGG<span> Mobile</span></strong><nav aria-label="Legal documents"><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account/">Account &amp; data deletion</a></nav></header>
+<main>
+<h1>Privacy Policy</h1>
+<small>DGG Mobile · Updated December 15, 2026</small>
+<section><h2>About DGG Mobile</h2>
+<p>DGG Mobile is an independent app for watching streams, exploring replays and chatting on Destiny.gg. This policy covers guests and signed-in users. You can read it offline. Opening an external link contacts the linked service.</p>
+<p>The app connects your device directly to other services. I do not operate a DGG Mobile account server, sell your personal information or use a separate advertising or analytics SDK. Embedded sites and players can collect data and show ads.</p>
+<a href="mailto:developer@lucas-haux.com">developer@lucas-haux.com</a>
+</section>
+<section><h2>What loads when you open the app</h2>
+<p>After you agree, Home requests live status, schedules, videos and replays from Destiny.gg. Status can refresh while Home is visible. Images, thumbnails, badges and emotes load from their hosts, which may include YouTube and content delivery networks. Opening the streamer list or checking available streams can also connect to Destiny.gg’s live service.</p>
+<p>Home also requests recent uploads and appearances from my shared feed on Google Cloud Run. The feed uses Destiny.gg’s public video selections and caches YouTube Data API results for up to ten minutes. Everyone gets the same lists. The app sends no login cookies, chat messages or viewing history to this feed. I use Google Cloud request logs for operation and troubleshooting. See Request data deletion below for details.</p>
+<p>Even as a guest, your requests reveal your IP address, which can indicate approximate location, and may include the time, device and browser information, app identity, referring page, requested content and identifiers. Providers use this information to deliver and protect their services, measure usage and personalize content or ads under their own policies.</p>
+</section>
+<section><h2>Sign-in and public chat</h2>
+<p>You can read chat as a guest. If you sign in, Destiny.gg and your chosen login provider handle credentials and account information in an in-app browser. DGG Mobile reads the cookies for Destiny.gg chat and sends them over a secure connection to chat.destiny.gg to recognize your session. Keep these cookies private.</p>
+<p>The app displays usernames, messages, badges and moderation notices. Sending a message shares it with Destiny.gg and other chat participants. Others may copy or retain it. The app keeps up to 400 recent messages in memory and can hold a paused view while the room is open. It does not save a chat transcript to app preferences.</p>
+<a href="https://www.destiny.gg/agreement">Destiny.gg terms and privacy policy</a>
+</section>
+<section><h2>YouTube and Google</h2>
+<p>DGG Mobile uses YouTube API Services. Loading thumbnails or a player may send information to Google before you press play. Videos can start automatically. Google can receive video IDs, player interactions, playback information, cookies and device identifiers for playback, security, measurement, recommendations and advertising.</p>
+<p>Some video links open in YouTube or your browser, including when the app cannot verify that a video can play here.</p>
+<p>On Android, embedded YouTube players can send the app package name, version, signing certificate and a device attestation token from Google Play services for integrity checks. The app uses player state and quality events for on-screen controls. It does not request access to your YouTube account. Connections you authorize through other services can be reviewed or revoked in Google account permissions.</p>
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+<a href="https://security.google.com/settings/security/permissions">Google account permissions</a>
+</section>
+<section><h2>Kick and other streams</h2>
+<p>Opening a stream can load Kick even without a Kick account, including when another source is offline. Kick and its delivery providers receive requests for the channel and media along with network and device information. They may use cookies and playback activity for delivery, security, analytics and ads. On Android the app reads the playing video’s height to display resolution.</p>
+<p>Android picture-in-picture can switch a YouTube stream to a matching Kick stream. Audio-only mode requests channel information from Kick and streams audio from Amazon IVS using a playback URL. Playback can continue in the background and media details can appear on the lock screen. Leave the room to stop audio.</p>
+<p>Other available sources include Twitch, Vimeo, Rumble, AngelThump and Linkers. Replay pages, embedded sites and links may load additional providers. Each receives requests for its own content and applies its own policies.</p>
+<a href="https://kick.com/privacy-policy">Kick Privacy Policy</a>
+<a href="https://kick.com/terms-of-service">Kick Terms of Service</a>
+</section>
+<section><h2>Cookies, storage and security</h2>
+<p>In-app websites and players may read and write cookies, local storage, cached files and similar identifiers for sign-in, preferences, fraud prevention, analytics and advertising. Some may associate visits with an existing account. Storage can persist across launches until it expires, is evicted or you clear it. Clearing cookies can also reset a site’s privacy choices. Use the provider’s own privacy controls to manage personalization and advertising.</p>
+<p>The app uses HTTPS and secure WebSockets for its connections to Destiny.gg and stores settings and the accepted policy version in app storage until reset or removal. Device backups may preserve or restore data. Your operating system manages app isolation. No storage or transmission method is completely secure. External services may process and retain information in other countries under their own rules.</p>
+</section>
+<section><h2>Optional Android battery statistics</h2>
+<p>If you turn this on in Settings → Battery usage, the app samples elapsed time, charging state and phone battery level on activity changes and about once a minute while active. It saves totals for video, audio, chat and other screens to estimate battery use, including background audio. The app does not upload these totals. Reset them on that screen or switch tracking off to erase them. Android keeps its own separate battery history.</p>
+</section>
+<section id="account-deletion"><h2>Delete Destiny.gg account</h2>
+<p>DGG Mobile uses your Destiny.gg account for chat. There is no separate DGG Mobile account. Choose Continue to Destiny.gg to open your profile settings.</p>
+<p>In Profile → Settings, check that you’re on the correct account. Select the red account deletion button, then confirm in the popup.</p>
+<p>If you see “Access Denied”, sign in to Destiny.gg in your browser, return here and select Continue to Destiny.gg again.</p>
+<p>Removal affects your Destiny.gg account on every device. Destiny.gg says it processes requests within 30 days. Private messages remain in recipients’ inboxes with your username obscured.</p>
+<a class="action" href="https://www.destiny.gg/profile/settings">Continue to Destiny.gg</a>
+<a href="https://www.destiny.gg/login">Sign in to Destiny.gg in your browser</a>
+<a href="https://www.destiny.gg/agreement#Account_Deletion">Destiny.gg account deletion instructions</a>
+</section>
+<section><h2>Request data deletion</h2>
+<p>To request deletion of personal data held by the DGG Mobile developer, email developer@lucas-haux.com, even if you have uninstalled the app. Describe the records you want removed, such as a previous support conversation. Never include passwords, cookies or login codes.</p>
+<p>I may need to verify the request. I will reply with the outcome and explain any records I must retain. The public video feed has no account identifier. Google Cloud request logs can include IP addresses, request times, user agents and response status. These logs expire after 30 days and may be difficult to associate with a specific person.</p>
+<a class="action" href="mailto:developer@lucas-haux.com?subject=DGG%20Mobile%20data%20deletion%20request">Request data deletion</a>
+</section>
+<section><h2>Delete data on your device</h2>
+<p>In Settings → Privacy &amp; legal, choose Clear website data to clear cookies, web local storage and web cache. This can sign you out of in-app sites.</p>
+<p>Choose Delete all local app data to also remove playback preferences, battery statistics and saved agreement and return to the welcome screen. This leaves your online accounts, messages, device backups and records held by other providers in place. To remove any remaining app files, clear app storage on Android or delete the app on iOS.</p>
+</section>
+<section><h2>Questions, rights and updates</h2>
+<p>Email me to ask a question, make a complaint or request access, correction, export or deletion. Include only the information needed to identify your request. Never send passwords or cookies. I use your address, message and any attachments to respond through my email provider and keep correspondence only as needed to resolve the request or meet legal obligations.</p>
+<p>Depending on where you live, you may also object to or restrict processing, withdraw consent or complain to a data protection authority. Withdrawal does not undo earlier processing. I may need to verify your identity before acting.</p>
+<p>DGG Mobile is intended for adults. If you believe a child has shared personal information with me, please contact me. I will update the date above when this policy changes and ask you to agree again before new uses of your information.</p>
+<a href="mailto:developer@lucas-haux.com">developer@lucas-haux.com</a>
+</section>
+</main>
+<footer>DGG Mobile<a href="mailto:developer@lucas-haux.com">developer@lucas-haux.com</a></footer>
+</body>
+</html>
