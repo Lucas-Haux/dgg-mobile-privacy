@@ -33,7 +33,7 @@ footer{margin-top:42px;border-top:1px solid #2c384b;border-bottom:none;font-size
 <header><strong>DGG<span> Mobile</span></strong><nav aria-label="Legal documents"><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account/">Account &amp; data deletion</a></nav></header>
 <main>
 <h1>Privacy Policy</h1>
-<small>DGG Mobile · Updated December 16, 2026</small>
+<small>DGG Mobile · Updated December 20, 2026</small>
 <section><h2>About DGG Mobile</h2>
 <p>DGG Mobile is an independent app for watching streams, exploring replays and chatting on Destiny.gg. This policy covers guests and signed-in users. You can read it offline. Opening an external link contacts the linked service.</p>
 <p>The app connects your device directly to other services. I do not operate a DGG Mobile account server, sell your personal information or use a separate advertising or analytics SDK. Embedded sites and players can collect data and show ads.</p>
@@ -48,6 +48,13 @@ footer{margin-top:42px;border-top:1px solid #2c384b;border-bottom:none;font-size
 <p>Live alerts are off by default. If you turn on Destiny goes live, DGG Mobile uses Google’s Firebase Cloud Messaging to notify you when Destiny starts streaming. You do not need a Destiny.gg account.</p>
 <p>Google uses a Firebase installation ID and a messaging token to deliver alerts to your copy of the app. Google also receives network information such as your IP address. My server checks Destiny’s public stream status once a minute. It sends the same alert to everyone who opted in, without receiving device tokens or keeping a subscriber list.</p>
 <p>You can turn alerts off at any time. See Delete data on your device below for what happens to the token. Firebase retains the installation ID until a separate deletion request is made through its API.</p>
+<a href="https://firebase.google.com/support/privacy">Firebase privacy and data retention</a>
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+</section>
+<section><h2>Optional feedback</h2>
+<p>You can send feedback without signing in. When you tap Send feedback, the app sends your text over HTTPS to Google Cloud Firestore. Firestore stores the text, submission time and a message ID. Google Apps Script automatically emails a copy of these details to developer@lucas-haux.com.</p>
+<p>I use feedback to review suggestions, investigate bugs and improve the app. The app does not attach your email address, account details, chat history or device identifiers. Google receives network information such as your IP address. Please leave personal details out of your message.</p>
+<p>I keep the Firestore and email copies only as long as needed to review and address your feedback. To prevent duplicate emails, the script remembers the time and ID of the last message it forwarded until it forwards the next one. See Request data deletion below.</p>
 <a href="https://firebase.google.com/support/privacy">Firebase privacy and data retention</a>
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
 </section>
@@ -88,6 +95,7 @@ footer{margin-top:42px;border-top:1px solid #2c384b;border-bottom:none;font-size
 </section>
 <section><h2>Request data deletion</h2>
 <p>To request deletion of personal data held by the DGG Mobile developer, email developer@lucas-haux.com, even if you have uninstalled the app. Describe the records you want removed, such as a previous support conversation. Never include passwords, cookies or login codes.</p>
+<p>To request deletion of feedback from Firestore and email, include the approximate date, time, time zone and a short excerpt so I can find it. Clearing app data or deleting your Destiny.gg account does not remove feedback you already sent.</p>
 <p>I may need to verify the request. I will reply with the outcome and explain any records I must retain. The public video feed has no account identifier. Google Cloud request logs can include IP addresses, request times, user agents and response status. These logs expire after 30 days and may be difficult to associate with a specific person.</p>
 <a class="action" href="mailto:developer@lucas-haux.com?subject=DGG%20Mobile%20data%20deletion%20request">Request data deletion</a>
 </section>
