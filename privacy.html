@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="dark">
-<title>DGG Mobile Privacy Policy</title>
+<title>Unofficial DGG Privacy Policy</title>
 <style>
 *{box-sizing:border-box}
 body{margin:auto;padding:0 22px;max-width:800px;color:#d9e2ef;background:#0c1018;font:17px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
@@ -30,43 +30,44 @@ footer{margin-top:42px;border-top:1px solid #2c384b;border-bottom:none;font-size
 </style>
 </head>
 <body>
-<header><strong>DGG<span> Mobile</span></strong><nav aria-label="Legal documents"><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account/">Account &amp; data deletion</a></nav></header>
+<header><strong>Unofficial DGG</strong><nav aria-label="Legal documents"><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account/">Account &amp; data deletion</a></nav></header>
 <main>
 <h1>Privacy Policy</h1>
-<small>DGG Mobile · Updated December 20, 2026</small>
-<section><h2>About DGG Mobile</h2>
-<p>DGG Mobile is an independent app for watching streams, exploring replays and chatting on Destiny.gg. This policy covers guests and signed-in users. You can read it offline. Opening an external link contacts the linked service.</p>
-<p>The app connects your device directly to other services. I do not operate a DGG Mobile account server, sell your personal information or use a separate advertising or analytics SDK. Embedded sites and players can collect data and show ads.</p>
+<small>Unofficial DGG · Updated December 21, 2026</small>
+<section><h2>About Unofficial DGG</h2>
+<p>Unofficial DGG is an independent app for watching streams, exploring replays and chatting on Destiny.gg. This policy covers guests and signed-in users. You can read it offline. Opening an external link contacts the linked service.</p>
+<p>The app connects your device directly to other services. I do not operate an Unofficial DGG account server, sell your personal information or use a separate advertising or analytics SDK. Embedded sites and players can collect data and show ads.</p>
 <a href="mailto:developer@lucas-haux.com">developer@lucas-haux.com</a>
 </section>
 <section><h2>What loads when you open the app</h2>
-<p>After you agree, Home requests live status, schedules, videos and replays from Destiny.gg. Status can refresh while Home is visible. Images, thumbnails, badges and emotes load from their hosts, which may include YouTube and content delivery networks. Opening the streamer list or checking available streams can also connect to Destiny.gg’s live service.</p>
-<p>Home also requests recent uploads and appearances from my shared feed on Google Cloud Run. The feed uses Destiny.gg’s public video selections and caches YouTube Data API results for up to ten minutes. Everyone gets the same lists. The app sends no login cookies, chat messages or viewing history to this feed. I use Google Cloud request logs for operation and troubleshooting. See Request data deletion below for details.</p>
+<p>After you agree, Home requests live status, videos and replays from Destiny.gg. It reads the public stream schedule from Google Calendar without accessing your personal calendars. Home and Event Schedule request public channel pictures and recording details from Kick, including titles, start times, durations and views. Status can refresh while Home is visible. Images, thumbnails, badges and emotes load from their hosts, which may include YouTube and content delivery networks. Opening the streamer list or checking available streams can also connect to Destiny.gg’s live service.</p>
+<p>Home also requests recent uploads and appearances from my shared feed on Google Cloud Run. The feed uses Destiny.gg’s public video selections and caches those YouTube Data API results for up to ten minutes. Past streams requests pages of YouTube replays and monthly chapter lists from this feed. It caches the archive for up to 30 minutes and public spreadsheet chapters for up to an hour. Your searches stay on your device. Everyone gets the same lists. The app sends no login cookies, chat messages or viewing history to this feed. I use Google Cloud request logs for operation and troubleshooting. See Request data deletion below for details.</p>
 <p>Even as a guest, your requests reveal your IP address, which can indicate approximate location, and may include the time, device and browser information, app identity, referring page, requested content and identifiers. Providers use this information to deliver and protect their services, measure usage and personalize content or ads under their own policies.</p>
 </section>
 <section><h2>Optional live alerts on Android</h2>
-<p>Live alerts are off by default. If you turn on Destiny goes live, DGG Mobile uses Google’s Firebase Cloud Messaging to notify you when Destiny starts streaming. You do not need a Destiny.gg account.</p>
+<p>Live alerts are off by default. If you turn on Destiny goes live, Unofficial DGG uses Google’s Firebase Cloud Messaging to notify you when Destiny starts streaming. You do not need a Destiny.gg account.</p>
 <p>Google uses a Firebase installation ID and a messaging token to deliver alerts to your copy of the app. Google also receives network information such as your IP address. My server checks Destiny’s public stream status once a minute. It sends the same alert to everyone who opted in, without receiving device tokens or keeping a subscriber list.</p>
 <p>You can turn alerts off at any time. See Delete data on your device below for what happens to the token. Firebase retains the installation ID until a separate deletion request is made through its API.</p>
 <a href="https://firebase.google.com/support/privacy">Firebase privacy and data retention</a>
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
 </section>
 <section><h2>Optional feedback</h2>
-<p>You can send feedback without signing in. When you tap Send feedback, the app sends your text over HTTPS to Google Cloud Firestore. Firestore stores the text, submission time and a message ID. Google Apps Script automatically emails a copy of these details to developer@lucas-haux.com.</p>
-<p>I use feedback to review suggestions, investigate bugs and improve the app. The app does not attach your email address, account details, chat history or device identifiers. Google receives network information such as your IP address. Please leave personal details out of your message.</p>
+<p>You can send feedback without signing in. You may include an email address or Destiny.gg username if you want a reply. When you tap Send feedback, the app sends your message and any contact information you enter over HTTPS to Google Cloud Firestore. Firestore stores the text, submission time and a message ID. Google Apps Script automatically emails a copy of these details to developer@lucas-haux.com.</p>
+<p>I use feedback to review suggestions, investigate bugs and improve the app. I use optional contact information to follow up about your feedback. The app does not automatically attach your email address, account details, chat history or device identifiers. Google receives network information such as your IP address. Please leave personal details out of your message.</p>
 <p>I keep the Firestore and email copies only as long as needed to review and address your feedback. To prevent duplicate emails, the script remembers the time and ID of the last message it forwarded until it forwards the next one. See Request data deletion below.</p>
 <a href="https://firebase.google.com/support/privacy">Firebase privacy and data retention</a>
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
 </section>
 <section><h2>Sign-in and public chat</h2>
-<p>You can read chat as a guest. If you sign in, Destiny.gg and your chosen login provider handle credentials and account information in an in-app browser. DGG Mobile reads the cookies for Destiny.gg chat and sends them over a secure connection to chat.destiny.gg to recognize your session. Keep these cookies private.</p>
+<p>You can read chat as a guest. If you sign in through the in-app browser, Destiny.gg and your chosen login provider handle credentials and account information. Unofficial DGG reads the cookies for Destiny.gg chat and sends them over a secure connection to chat.destiny.gg to recognize your session. Keep these cookies private.</p>
+<p>On Android, you can instead paste a Destiny.gg login key. The app sends it directly to chat.destiny.gg over a secure connection to verify your account. Once verified, it saves the key encrypted on your device for future chat connections. It does not send the key to the developer or to Firebase. Treat it like a password.</p>
 <p>The app displays usernames, messages, badges and moderation notices. Sending a message shares it with Destiny.gg and other chat participants. Others may copy or retain it. The app keeps up to 400 recent messages in memory and can hold a paused view while the room is open. It does not save a chat transcript to app preferences.</p>
 <p>Blocked usernames and chat filters are saved on your device and apply across sign-ins. Manage them in Settings → Chat &amp; safety. Blocking does not change your Destiny.gg account.</p>
 <p>Reporting opens your email app with the selected username and message in a draft. Review or edit the draft before sending. Your email provider may save drafts. If you send a report, I receive your email address and the contents of your email to review the issue.</p>
 <a href="https://www.destiny.gg/agreement">Destiny.gg terms and privacy policy</a>
 </section>
 <section><h2>YouTube and Google</h2>
-<p>DGG Mobile uses YouTube API Services. Loading thumbnails or a player may send information to Google before you press play. Videos can start automatically. Google can receive video IDs, player interactions, playback information, cookies and device identifiers for playback, security, measurement, recommendations and advertising.</p>
+<p>Unofficial DGG uses YouTube API Services. Loading thumbnails or a player may send information to Google before you press play. Videos can start automatically. Google can receive video IDs, player interactions, playback information, cookies and device identifiers for playback, security, measurement, recommendations and advertising.</p>
 <p>Some video links open in YouTube or your browser, including when the app cannot verify that a video can play here.</p>
 <p>On Android, embedded YouTube players can send the app package name, version, signing certificate and a device attestation token from Google Play services for integrity checks. The app uses player state and quality events for on-screen controls. It does not request access to your YouTube account. Connections you authorize through other services can be reviewed or revoked in Google account permissions.</p>
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
@@ -74,7 +75,7 @@ footer{margin-top:42px;border-top:1px solid #2c384b;border-bottom:none;font-size
 <a href="https://security.google.com/settings/security/permissions">Google account permissions</a>
 </section>
 <section><h2>Kick and other streams</h2>
-<p>Opening a stream can load Kick even without a Kick account, including when another source is offline. Kick and its delivery providers receive requests for the channel and media along with network and device information. They may use cookies and playback activity for delivery, security, analytics and ads. On Android the app reads the playing video’s height to display resolution.</p>
+<p>When you choose a Kick replay, the app sends the channel and recording ID to Destiny.gg to look up the playback URL, then plays the recording directly from Kick. Opening a stream can load Kick even without a Kick account, including when another source is offline. Kick and its delivery providers receive requests for the channel and media along with network and device information. They may use cookies and playback activity for delivery, security, analytics and ads. On Android the app reads the playing video’s height to display resolution.</p>
 <p>Android picture-in-picture can switch a YouTube stream to a matching Kick stream. Audio-only mode requests channel information from Kick and streams audio from Amazon IVS using a playback URL. Playback can continue in the background and media details can appear on the lock screen. Leave the room to stop audio.</p>
 <p>Other available sources include Twitch, Vimeo, Rumble, AngelThump and Linkers. Replay pages, embedded sites and links may load additional providers. Each receives requests for its own content and applies its own policies.</p>
 <a href="https://kick.com/privacy-policy">Kick Privacy Policy</a>
@@ -85,7 +86,7 @@ footer{margin-top:42px;border-top:1px solid #2c384b;border-bottom:none;font-size
 <p>The app uses HTTPS and secure WebSockets for its connections to Destiny.gg and stores settings and the accepted policy version in app storage until reset or removal. Device backups may preserve or restore data. Your operating system manages app isolation. No storage or transmission method is completely secure. External services may process and retain information in other countries under their own rules.</p>
 </section>
 <section id="account-deletion"><h2>Delete Destiny.gg account</h2>
-<p>DGG Mobile uses your Destiny.gg account for chat. There is no separate DGG Mobile account. Choose Continue to Destiny.gg to open your profile settings.</p>
+<p>Unofficial DGG uses your Destiny.gg account for chat. There is no separate Unofficial DGG account. Choose Continue to Destiny.gg to open your profile settings.</p>
 <p>In Profile → Settings, check that you’re on the correct account. Select the red account deletion button, then confirm in the popup.</p>
 <p>If you see “Access Denied”, sign in to Destiny.gg in your browser, return here and select Continue to Destiny.gg again.</p>
 <p>Removal affects your Destiny.gg account on every device. Destiny.gg says it processes requests within 30 days. Private messages remain in recipients’ inboxes with your username obscured.</p>
@@ -94,23 +95,24 @@ footer{margin-top:42px;border-top:1px solid #2c384b;border-bottom:none;font-size
 <a href="https://www.destiny.gg/agreement#Account_Deletion">Destiny.gg account deletion instructions</a>
 </section>
 <section><h2>Request data deletion</h2>
-<p>To request deletion of personal data held by the DGG Mobile developer, email developer@lucas-haux.com, even if you have uninstalled the app. Describe the records you want removed, such as a previous support conversation. Never include passwords, cookies or login codes.</p>
+<p>To request deletion of personal data held by the Unofficial DGG developer, email developer@lucas-haux.com, even if you have uninstalled the app. Describe the records you want removed, such as a previous support conversation. Never include passwords, cookies or login codes.</p>
 <p>To request deletion of feedback from Firestore and email, include the approximate date, time, time zone and a short excerpt so I can find it. Clearing app data or deleting your Destiny.gg account does not remove feedback you already sent.</p>
 <p>I may need to verify the request. I will reply with the outcome and explain any records I must retain. The public video feed has no account identifier. Google Cloud request logs can include IP addresses, request times, user agents and response status. These logs expire after 30 days and may be difficult to associate with a specific person.</p>
-<a class="action" href="mailto:developer@lucas-haux.com?subject=DGG%20Mobile%20data%20deletion%20request">Request data deletion</a>
+<a class="action" href="mailto:developer@lucas-haux.com?subject=Unofficial%20DGG%20data%20deletion%20request">Request data deletion</a>
 </section>
 <section><h2>Delete data on your device</h2>
-<p>On Android, turn off Destiny goes live in Settings → Notifications to stop alerts on this device. DGG Mobile asks Firebase to delete the messaging token. This needs an internet connection. Deleting the token does not delete the separate Firebase installation ID.</p>
+<p>On Android, turn off Destiny goes live in Settings → Notifications to stop alerts on this device. Unofficial DGG asks Firebase to delete the messaging token. This needs an internet connection. Deleting the token does not delete the separate Firebase installation ID.</p>
 <p>In Settings → Privacy &amp; legal, choose Clear website data to clear cookies, web local storage and web cache. This can sign you out of in-app sites.</p>
+<p>If you used a login key, sign out of chat or delete all local app data to remove the saved key. Clearing website data alone leaves it in place. You can revoke the key on Destiny.gg under Profile → Developer.</p>
 <p>Delete all local app data also turns off live alerts and returns you to the welcome screen. It clears blocked usernames, chat and playback settings, battery totals from older versions and your saved agreement. This leaves your online accounts, messages, device backups and records held by other providers in place. To remove any remaining app files, clear app storage on Android or delete the app on iOS.</p>
 </section>
 <section><h2>Questions, rights and updates</h2>
-<p>Email me to ask a question, make a complaint or request access, correction, export or deletion. Include only the information needed to identify your request. Never send passwords or cookies. I use your address, message and any attachments to respond through my email provider and keep correspondence only as needed to resolve the request or meet legal obligations.</p>
+<p>Email me to ask a question, make a complaint or request access, correction, export or deletion. Include only the information needed to identify your request. Never send passwords, login keys or cookies. I use your address, message and any attachments to respond through my email provider and keep correspondence only as needed to resolve the request or meet legal obligations.</p>
 <p>Depending on where you live, you may also object to or restrict processing, withdraw consent or complain to a data protection authority. Withdrawal does not undo earlier processing. I may need to verify your identity before acting.</p>
-<p>DGG Mobile is intended for adults. If you believe a child has shared personal information with me, please contact me. I will update the date above when this policy changes and ask you to agree again before new uses of your information.</p>
+<p>Unofficial DGG is intended for adults. If you believe a child has shared personal information with me, please contact me. I will update the date above when this policy changes and ask you to agree again before new uses of your information.</p>
 <a href="mailto:developer@lucas-haux.com">developer@lucas-haux.com</a>
 </section>
 </main>
-<footer>DGG Mobile<a href="mailto:developer@lucas-haux.com">developer@lucas-haux.com</a></footer>
+<footer>Unofficial DGG<a href="mailto:developer@lucas-haux.com">developer@lucas-haux.com</a></footer>
 </body>
 </html>
