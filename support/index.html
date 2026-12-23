@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Contact the developer of Unofficial DGG for help with streams, chat, sign-in and data requests.">
+  <title>Unofficial DGG Support</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: #c7d5e8;
+      background: radial-gradient(ellipse at 0 0, #073f5c, transparent 65%),
+        radial-gradient(ellipse at 100% 0, #292346, transparent 64%), #0c1018;
+      background-repeat: no-repeat;
+      background-size: 100% 24rem;
+      font: 1rem/1.55 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    main, footer { max-width: 45rem; margin: auto; padding: 0 1.25rem }
+    header { display: flex; align-items: center; gap: .65rem; font-weight: 700; color: white; padding-top: 2rem }
+    header svg { color: #7bd7ff; flex: none }
+    h1, h2, summary, strong { color: #f6f9ff }
+    h1 { font-size: clamp(2.1rem, 7vw, 3.3rem); letter-spacing: -.045em; line-height: 1.1; margin: 2rem 0 .85rem }
+    p { margin: 0; max-width: 62ch }
+    a { color: #8bdcff; text-underline-offset: .2em }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #c4adff; outline-offset: 3px }
+    .email {
+      display: inline-flex;
+      max-width: 100%;
+      align-items: center;
+      gap: .6rem;
+      margin: 1.15rem 0;
+      padding: .8rem 1.1rem;
+      background: #7bd7ff;
+      color: #071e30;
+      border-radius: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .email svg { flex: none }
+    .email:hover { background: #a6e4ff }
+    .hint, footer { font-size: .925rem; color: #afc0d7 }
+    h2 { font-size: 1.4rem; letter-spacing: -.025em; margin: 2rem 0 .75rem }
+    section { border-radius: 1.15rem; background: #172336; padding: 0 1.15rem }
+    details + details { border-top: 1px solid #304059 }
+    summary { display: flex; align-items: center; gap: 1rem; font-weight: 600; padding: 1rem 0; cursor: pointer; list-style: none }
+    summary::-webkit-details-marker { display: none }
+    summary::after {
+      content: "";
+      flex: none;
+      width: .5rem;
+      height: .5rem;
+      margin: 0 .2rem .25rem auto;
+      border: solid #8bdcff;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+    details[open] summary::after { transform: rotate(225deg); margin-bottom: -.25rem }
+    details p { padding: 0 0 1.1rem }
+    nav { display: flex; flex-wrap: wrap; gap: .1rem 1.2rem; margin: 1rem 0 }
+    nav a { padding: .65rem 0 }
+    footer { padding-bottom: 2rem }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 3h16a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H11l-7 5V21a2 2 0 0 1-1-2V6a3 3 0 0 1 3-3Z"/>
+        <path fill="currentColor" stroke="none" d="M11 7.5 19 12l-8 4.5z"/>
+      </svg>
+      Unofficial DGG
+    </header>
+    <h1>App support</h1>
+    <p>Email me for help with the app. You can also tap <strong>Feedback</strong> on the home screen and leave your email address for a reply.</p>
+    <a class="email" href="mailto:developer@lucas-haux.com?subject=Unofficial%20DGG%20support">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+        <rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/>
+      </svg>
+      <span>developer@lucas-haux.com</span>
+    </a>
+    <p class="hint">For bugs, include your device, app version and what happened. Never send passwords, login keys or verification codes.</p>
+
+    <h2 id="help">Common questions</h2>
+    <section aria-labelledby="help">
+      <details>
+        <summary>Why is the player blank?</summary>
+        <p>Check that the streamer is live. If you see <strong>Stream offline</strong>, tap <strong>Refresh</strong>. If more than one source is available, try another one. If the screen stays blank, email me with the stream and player you tried.</p>
+      </details>
+      <details>
+        <summary>How do I switch between chat and video?</summary>
+        <p>Drag the <strong>DGG Chat</strong> header up to hide the video and stop playback. Drag it down to bring the video back. To start with chat alone, tap <strong>Open chat</strong> on the home screen.</p>
+      </details>
+      <details>
+        <summary>Why can I read chat but not post?</summary>
+        <p>Guests can read chat. To post, tap <strong>Sign in</strong> and use your Destiny.gg account. If you already have a login key, paste it under <strong>Or use a login key</strong> and tap <strong>Connect</strong>. Keep the key private. You can revoke it on Destiny.gg under <strong>Profile → Developer</strong>.</p>
+        <p>If browser sign-in gets stuck, try <strong>Settings → Privacy &amp; legal → Clear website data</strong>, then sign in again. This can sign you out of other sites inside the app. It leaves saved login keys in place.</p>
+      </details>
+      <details>
+        <summary>How do I get live alerts?</summary>
+        <p>Open <strong>Settings → Notifications</strong>, turn on <strong>Destiny goes live</strong> and allow notifications when prompted. If alerts are missing, check the app’s notification permissions in your device settings. You can turn alerts off in the app at any time.</p>
+      </details>
+      <details>
+        <summary>How do I block or report someone?</summary>
+        <p>Press and hold a message. Choose <strong>Block user</strong> to hide their messages on this device. Choose <strong>Report message</strong> or <strong>Report user</strong>, select a reason and tap <strong>Send report</strong>. You can report as a guest. Manage blocks in <strong>Settings → Chat &amp; safety</strong>.</p>
+      </details>
+      <details>
+        <summary>How do I delete my data?</summary>
+        <p>Open <strong>Settings → Privacy &amp; legal</strong> to clear local data. This leaves your Destiny.gg account intact. See <a href="../delete-account/">account and data deletion</a> for help removing feedback or chat reports, or deleting your account.</p>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Policies and account help">
+      <a href="../privacy.html">Privacy Policy</a>
+      <a href="../terms.html">Terms of Use</a>
+      <a href="../delete-account/">Account &amp; data deletion</a>
+    </nav>
+    Unofficial DGG is an independent fan app and is not affiliated with Destiny.gg LLC.
+  </footer>
+</body>
+</html>
